@@ -50,17 +50,12 @@ header {
 .grid-2 {
   grid-template-columns: .5fr 1fr;
   align-items: center;
-  /* height: 10rem; */
 }
 
 nav ul {
   display: flex;
   justify-content: flex-end;
   gap: 3.2rem;
-}
-
-nav li {
-  list-style: none;
 }
 
 .menu {

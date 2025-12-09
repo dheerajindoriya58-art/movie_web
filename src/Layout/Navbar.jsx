@@ -20,7 +20,6 @@ function Navbar() {
 
                 <nav className={menu ? "mobile" : "web"}>
                     <ul>
-                        
                         <NavLink to="/"><a href="">Home</a></NavLink>
                         <NavLink to="/about"><a href="">About</a></NavLink>
                         <NavLink to="/movie"><a href="">Movie</a></NavLink>

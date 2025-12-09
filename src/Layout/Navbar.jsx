@@ -15,7 +15,7 @@ function Navbar() {
             <div className='container grid grid-2'>
 
                 <div className="logo">
-                    <h1>navbar</h1>
+                    <h1>MovieApp</h1>
                 </div>
 
                 <nav className={menu ? "mobile" : "web"}>

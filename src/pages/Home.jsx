@@ -1,4 +1,5 @@
 import React from 'react'
+import { NavLink } from 'react-router-dom';
 
 function Home() {
     return (
@@ -9,9 +10,13 @@ function Home() {
                 <p>
                     After the devastating events of Avengers: Infinity War, the universe is in ruins.
                 </p>
-                <button>
-                    Watch Now
-                </button>
+
+                <NavLink to="/movie">
+                    <button >
+                        Watch Now
+                    </button>
+                </NavLink>
+
             </div>
 
         </div>

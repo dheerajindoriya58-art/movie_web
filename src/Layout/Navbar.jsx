@@ -23,12 +23,15 @@ function Navbar() {
                         <li>
                         <NavLink to="/"><a href="">Home</a></NavLink>
                         </li>
+
                         <li>
                         <NavLink to="/about"><a href="">About</a></NavLink>
                         </li>
+
                         <li>
                         <NavLink to="/movie"><a href="">Movie</a></NavLink>
                         </li>
+                        
                     </ul>
                 </nav>
 

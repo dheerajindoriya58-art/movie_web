@@ -11,42 +11,34 @@ function Navbar() {
     }
 
     return (
-       
 
-    <header className='max-w-full mx-auto shadow-2xl'>
 
-                <div className='container mx-auto flex justify-between p-[20px]'>
+        <header className='max-w-full mx-auto shadow-2xl'>
 
-                    <div>
-                        <h1 className='text-[20px] font-bold'>MovieApp</h1>
-                    </div>
+            <div className='container mx-auto flex justify-between p-[20px]'>
 
-                    <nav className={menu ? "mobile" : "web"}>
+                <div>
+                    <h1 className='text-[20px] font-bold'>MovieApp</h1>
+                </div>
 
-                        <ul className='flex flex-end gap-[20px]'>
+                <div className='flex gap-4 flex-end items-center'>
 
-                            <li>
-                                <NavLink to="/"><a href="">Home</a></NavLink>
-                            </li>
-                            
-                            <li>
-                                <NavLink to="/about"><a href="">About</a></NavLink>
-                            </li>
+                    <select className='bg-transparent border-2 border-black rounded p-2'>
+                        <option value="">English</option>
+                        <option value="">Hindi</option>
+                    </select>
 
-                            <li>
-                                <NavLink to="/movie"><a href="">Movie</a></NavLink>
-                            </li>
-
-                        </ul>
-                    </nav>
-
-                    <div onClick={handleMenu}>
-                        <button className='hidden'>{menu ? <RxCross1 /> : <CiMenuBurger />}</button>
-                    </div>
+                    <button className='bg-red-500 text-white w-[120px] rounded p-2 text-center'>Sign in</button>
 
                 </div>
 
-            </header>
+                <div onClick={handleMenu}>
+                    <button className='hidden'>{menu ? <RxCross1 /> : <CiMenuBurger />}</button>
+                </div>
+
+            </div>
+
+        </header>
 
     )
 }

@@ -32,7 +32,7 @@ export default function Detail() {
                 <img
                     src={Poster}
                     alt={Title}
-                    className="w-[300px] h-[300px] rounded-lg shadow-lg object-cover object-center"
+                    className="w-[320px] h-auto rounded-lg shadow-lg object-cover object-top"
                 />
             </div>
 

@@ -25,22 +25,43 @@ export default function Detail() {
     const { Poster, Title, Plot, imdbRating, Released } = movie;
 
     return (
-        <div className="details grid-two-cols grid">
-            <div className="full-img">
-                <img src={Poster} alt={Title} />
+        <div className="container mx-auto px-6 py-10 grid grid-cols-1 md:grid-cols-2 gap-10 shadow-2xl">
+
+            {/* Image Section */}
+            <div className="w-full">
+                <img
+                    src={Poster}
+                    alt={Title}
+                    className="w-[300px] h-[300px] rounded-lg shadow-lg object-cover object-center"
+                />
             </div>
 
-            <div className="detail">
-                <h2>{Title}</h2>
-                <p>{Plot}</p>
-                <p><b>Rating:</b> {imdbRating}</p>
-                <p><b>Released:</b> {Released}</p>
+            {/* Details Section */}
+            <div className="flex flex-col justify-center text-black">
+                <h2 className="text-3xl font-bold mb-4">
+                    {Title}
+                </h2>
+
+                <p className="text-black mb-4">
+                    {Plot}
+                </p>
+
+                <p className="mb-2">
+                    <span className="font-semibold">Rating:</span> {imdbRating}
+                </p>
+
+                <p className="mb-6">
+                    <span className="font-semibold">Released:</span> {Released}
+                </p>
 
                 <NavLink to="/movie">
-<button>Back</button>
+                    <button className="w-fit px-6 py-3 bg-red-600 hover:bg-red-700 transition rounded-md font-semibold">
+                        Back
+                    </button>
                 </NavLink>
             </div>
 
         </div>
+
     );
 }

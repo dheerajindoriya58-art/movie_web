@@ -11,11 +11,11 @@ function Navbar() {
     }
 
     return (
-        <header>
-            <div className='container grid grid-2'>
+        <header className='container shadow-2xl'>
+            <div className='container mx-auto'>
 
-                <div className="logo">
-                    <h1>MovieApp</h1>
+                <div>
+                    <h1 className='text-[20px] font-bold'>MovieApp</h1>
                 </div>
 
                 <nav className={menu ? "mobile" : "web"}>
@@ -36,7 +36,7 @@ function Navbar() {
                 </nav>
 
                 <div onClick={handleMenu}>
-                    <button className='menu'>{menu ? <RxCross1 /> : <CiMenuBurger />}</button>
+                    <button className=''>{menu ? <RxCross1 /> : <CiMenuBurger />}</button>
                 </div>
 
             </div>

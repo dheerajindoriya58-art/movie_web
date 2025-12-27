@@ -4,36 +4,26 @@ import { RxCross1 } from 'react-icons/rx';
 import { NavLink } from 'react-router-dom';
 
 function Navbar() {
-    const [menu, setMenu] = useState(false);
-
-    const handleMenu = () => {
-        setMenu(!menu);
-    }
-
+    
     return (
 
+        <header className='w-full mx-auto bg-[rgba(0,0,0,0.1)]'>
 
-        <header className='max-w-full mx-auto shadow-2xl'>
-
-            <div className='container mx-auto flex justify-between p-[20px]'>
+            <div className='max-w-[1070px] mx-auto grid grid-cols-[20%_auto] p-[20px]'>
 
                 <div>
                     <h1 className='text-[20px] font-bold'>MovieApp</h1>
                 </div>
 
-                <div className='flex gap-4 flex-end items-center'>
+                <div className='flex ml-auto items-center gap-5'>
 
-                    <select className='bg-transparent border-2 border-black rounded p-2'>
+                    <select className='bg-transparent border-2 border-white rounded p-2 cursor-pointer'>
                         <option value="">English</option>
                         <option value="">Hindi</option>
                     </select>
 
                     <button className='bg-red-500 text-white w-[120px] rounded p-2 text-center'>Sign in</button>
 
-                </div>
-
-                <div onClick={handleMenu}>
-                    <button className='hidden'>{menu ? <RxCross1 /> : <CiMenuBurger />}</button>
                 </div>
 
             </div>

@@ -98,6 +98,7 @@ export default function Movie() {
               <p className="mt-3 text-center text-base font-medium">
                 {m.Title}
               </p>
+              
             </NavLink>
           ))
         ) : (

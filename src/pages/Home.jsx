@@ -4,9 +4,9 @@ function Home() {
   return (
 
     <div
-      className="w-full min-h-screen bg-[url('https://xboxwire.thesourcemediaassets.com/sites/2/2023/05/Background-size1920x1080-4e1694a6-75aa-4c36-9d4d-7fb6a3102005-bc5318781aad7f5c8520.png')] bg-cover bg-top"
+      className="w-full min-h-screen bg-[url('https://xboxwire.thesourcemediaassets.com/sites/2/2023/05/Background-size1920x1080-4e1694a6-75aa-4c36-9d4d-7fb6a3102005-bc5318781aad7f5c8520.png')] bg-cover bg-top z-30"
     >
-      <div className="w-full min-h-screen bg-[rgba(0,0,0,0.7)] grid place-content-center text-white px-4">
+      <div className="w-full min-h-screen bg-[rgba(0,0,0,0.7)] grid place-content-center text-white px-4 z-40">
 
         <div className="flex flex-col items-center max-w-3xl text-center">
 

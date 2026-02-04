@@ -59,6 +59,7 @@ export default function Detail() {
                         Back
                     </button>
                 </NavLink>
+                
             </div>
 
         </div>
